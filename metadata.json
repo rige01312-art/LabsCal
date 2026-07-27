@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator PPM",
+  "description": "Aplikasi sederhana untuk menghitung PPM dari mg zat aktif dan volume labu (ml).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
